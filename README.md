@@ -1,0 +1,1 @@
+Kotoba no Tabi is an AI-powered Japanese language learning RPG that transforms studying into an immersive adventure. Players embark on a journey through a story-driven world, completing daily quests, language challenges, and improving their Japanese vocabulary and grammar in a fun, interactive way. 
